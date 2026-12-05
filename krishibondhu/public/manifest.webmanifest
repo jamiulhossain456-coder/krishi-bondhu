@@ -1,0 +1,13 @@
+{
+  "name": "KrishiBondhu",
+  "short_name": "KrishiBondhu",
+  "description": "Connected crop care, input credit, and direct farm markets for Bangladesh.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#065f46",
+  "lang": "bn",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "business", "utilities"]
+}
